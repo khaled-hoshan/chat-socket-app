@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8080/messages";
+const API_URL = "https://chat-socket-app-2uek.onrender.com/messages";
 const POLL_INTERVAL = 1500;
 
 const usernameInput = document.getElementById("username");
