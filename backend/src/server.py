@@ -1,3 +1,4 @@
+import os
 import socket  # socket is a low-level networking interface that allows us to send messages accross networks.
 import json
 from threading import (
@@ -164,5 +165,6 @@ class Server:
 
 
 if __name__ == "__main__":
-    server = Server("0.0.0.0", 8080)
+    port = int(os.environ.get("PORT", 8080))
+    server = Server("0.0.0.0", port)
     server.listen()
